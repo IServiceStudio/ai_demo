@@ -1,0 +1,11 @@
+spring:
+  ai:
+    deepseek:
+      api-key: sk-51136fa412b54f6f8af1d93ebccce2e3
+      chat:
+        model: deepseek-flash
+logging:
+  level:
+    org.springframework.ai.chat.client.advisor: debug
+    com.example.advisor_demo.tools: debug
+    com.example.advisor_demo.advisors: debug

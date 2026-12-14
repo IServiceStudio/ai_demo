@@ -1,0 +1,21 @@
+spring:
+  ai:
+    chat:
+      client:
+        enabled: false
+llm:
+  models:
+    deepseek:
+      base-url: https://api.deepseek.com
+      api-key: sk-51136fa412b54f6f8af1d93ebccce2e3
+      model: deepseek-flash
+      temperature: 0.7
+    qwen:
+      base-url: https://llm-ydbubgz47ygtrpc0.cn-beijing.maas.aliyuncs.com/compatible-mode/v1
+      api-key: sk-5c86e667e1ab443a9f15f6a9bbc8409e
+      model: qwen4-max
+      temperature: 0.7
+
+logging:
+  level:
+    org.springframework.ai.chat.client.advisor: debug

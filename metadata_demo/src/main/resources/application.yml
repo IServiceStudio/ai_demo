@@ -1,0 +1,6 @@
+spring:
+  ai:
+    deepseek:
+      api-key: sk-51136fa412b54f6f8af1d93ebccce2e3
+      chat:
+        model: deepseek-flash
