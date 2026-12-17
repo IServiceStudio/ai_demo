@@ -3,7 +3,7 @@
   <component name="CompilerConfiguration">
     <annotationProcessing>
       <profile default="true" name="Default" enabled="true" />
-      <profile name="Annotation profile for metadata_demo" enabled="true">
+      <profile name="Annotation profile for struct_demo" enabled="true">
         <sourceOutputDir name="target/generated-sources/annotations" />
         <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
         <outputRelativeToContentRoot value="true" />
@@ -12,6 +12,7 @@
         </processorPath>
         <module name="prompt_demo" />
         <module name="advisor_demo" />
+        <module name="struct_demo" />
         <module name="metadata_demo" />
         <module name="chat_client_demo" />
       </profile>
@@ -23,6 +24,7 @@
       <module name="chat_client_demo" options="-parameters" />
       <module name="metadata_demo" options="-parameters" />
       <module name="prompt_demo" options="-parameters" />
+      <module name="struct_demo" options="-parameters" />
     </option>
   </component>
 </project>
